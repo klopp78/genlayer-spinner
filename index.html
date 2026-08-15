@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>GenLayer Spinner</title>
+    <meta
+      name="description"
+      content="A web-ready loading spinner concept for the GenLayer Portal."
+    />
+    <link rel="stylesheet" href="./spinner.css" />
+  </head>
+  <body>
+    <main class="page">
+      <section class="intro">
+        <div>
+          <p class="eyebrow">GenLayer Portal loading motion</p>
+          <h1>GenLayer Spinner</h1>
+          <p class="summary">
+            A compact animated spinner using a judge-ring motif: ordered outer
+            consensus ticks, an AI reasoning pulse, and a central verdict mark.
+          </p>
+        </div>
+        <div class="hero-sample" aria-label="Large GenLayer spinner preview">
+          <div class="genlayer-spinner genlayer-spinner-xl" role="status" aria-label="Loading">
+            <span class="genlayer-spinner-ring"></span>
+            <span class="genlayer-spinner-orbit"></span>
+            <span class="genlayer-spinner-core"></span>
+          </div>
+        </div>
+      </section>
+
+      <section class="preview-grid" aria-label="Spinner previews">
+        <article class="preview preview-light">
+          <h2>Light background</h2>
+          <div class="sizes">
+            <div class="sample">
+              <div class="genlayer-spinner genlayer-spinner-sm" role="status" aria-label="Loading">
+                <span class="genlayer-spinner-ring"></span>
+                <span class="genlayer-spinner-orbit"></span>
+                <span class="genlayer-spinner-core"></span>
+              </div>
+              <span>24px</span>
+            </div>
+            <div class="sample">
+              <div class="genlayer-spinner genlayer-spinner-md" role="status" aria-label="Loading">
+                <span class="genlayer-spinner-ring"></span>
+                <span class="genlayer-spinner-orbit"></span>
+                <span class="genlayer-spinner-core"></span>
+              </div>
+              <span>48px</span>
+            </div>
+            <div class="sample">
+              <div class="genlayer-spinner genlayer-spinner-lg" role="status" aria-label="Loading">
+                <span class="genlayer-spinner-ring"></span>
+                <span class="genlayer-spinner-orbit"></span>
+                <span class="genlayer-spinner-core"></span>
+              </div>
+              <span>96px</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="preview preview-dark">
+          <h2>Dark background</h2>
+          <div class="sizes">
+            <div class="sample">
+              <div class="genlayer-spinner genlayer-spinner-sm" role="status" aria-label="Loading">
+                <span class="genlayer-spinner-ring"></span>
+                <span class="genlayer-spinner-orbit"></span>
+                <span class="genlayer-spinner-core"></span>
+              </div>
+              <span>24px</span>
+            </div>
+            <div class="sample">
+              <div class="genlayer-spinner genlayer-spinner-md" role="status" aria-label="Loading">
+                <span class="genlayer-spinner-ring"></span>
+                <span class="genlayer-spinner-orbit"></span>
+                <span class="genlayer-spinner-core"></span>
+              </div>
+              <span>48px</span>
+            </div>
+            <div class="sample">
+              <div class="genlayer-spinner genlayer-spinner-lg" role="status" aria-label="Loading">
+                <span class="genlayer-spinner-ring"></span>
+                <span class="genlayer-spinner-orbit"></span>
+                <span class="genlayer-spinner-core"></span>
+              </div>
+              <span>96px</span>
+            </div>
+          </div>
+        </article>
+      </section>
+
+      <section class="implementation">
+        <div>
+          <h2>Implementation notes</h2>
+          <p>
+            The spinner is pure HTML and CSS. It uses CSS variables for size and
+            color, no images, no JavaScript, and a reduced-motion fallback.
+          </p>
+        </div>
+        <ul>
+          <li>Web-ready CSS animation with a smooth infinite loop.</li>
+          <li>Readable at 24px, 48px, and 96px.</li>
+          <li>Works on light and dark Portal surfaces.</li>
+          <li>Identity cues: consensus ring, verdict core, GenLayer accent colors.</li>
+        </ul>
+      </section>
+    </main>
+  </body>
+</html>
